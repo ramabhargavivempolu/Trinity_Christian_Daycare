@@ -1,0 +1,487 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trinity Christian Daycare</title>
+    
+    <!-- Tailwind CSS for Styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Font (Fredoka & Open Sans) -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body { font-family: 'Open Sans', sans-serif; }
+        h1, h2, h3, h4, .font-heading { font-family: 'Fredoka', sans-serif; }
+        
+        /* Smooth fade for page transitions */
+        .page-section {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.3s ease-in-out;
+        }
+        .page-section.active {
+            display: block;
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Top Banner -->
+    <div class="bg-sky-600 text-white py-2 px-4 text-center text-sm font-medium">
+        <span class="hidden sm:inline">Call us today: </span>
+        <a href="tel:4143691641" class="underline hover:text-yellow-200">414-369-1641</a>
+        <span class="mx-2">|</span>
+        <span>Now Enrolling Ages 4 Weeks – 12 Years</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex-shrink-0 flex items-center cursor-pointer" onclick="showPage('home')">
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-gradient-to-tr from-sky-400 to-rose-400 rounded-lg flex items-center justify-center text-white font-bold text-xl mr-3 shadow-sm font-heading">
+                            T
+                        </div>
+                        <div>
+                            <span class="block text-xl font-extrabold text-sky-800 leading-none font-heading">Trinity</span>
+                            <span class="block text-sm font-semibold text-rose-500 leading-none">Christian Daycare</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-1" id="desktop-menu">
+                    <!-- Links injected by JS -->
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center md:hidden">
+                    <button onclick="toggleMobileMenu()" class="inline-flex items-center justify-center p-2 rounded-md text-slate-400 hover:text-slate-500 hover:bg-slate-100 focus:outline-none">
+                        <i data-lucide="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3" id="mobile-menu-items">
+                <!-- Links injected by JS -->
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT AREA -->
+    <div id="content-area">
+
+        <!-- PAGE: HOME -->
+        <div id="home" class="page-section active">
+            <!-- Hero -->
+            <div class="relative bg-gradient-to-b from-sky-100 to-white overflow-hidden">
+                <div class="max-w-7xl mx-auto">
+                    <div class="relative z-10 pb-8 bg-transparent sm:pb-16 md:pb-20 lg:max-w-2xl lg:w-full lg:pb-28 xl:pb-32 pt-20 px-4 sm:px-6 lg:px-8">
+                        <main class="mt-10 mx-auto max-w-7xl sm:mt-12 md:mt-16 lg:mt-20 xl:mt-28">
+                            <div class="sm:text-center lg:text-left">
+                                <span class="inline-block py-1 px-3 rounded-full bg-yellow-300 text-yellow-900 text-sm font-semibold mb-4 shadow-sm">
+                                    Now Enrolling: Ages 4 Weeks – 12 Years
+                                </span>
+                                <h1 class="text-4xl tracking-tight font-extrabold text-slate-900 sm:text-5xl md:text-6xl">
+                                    <span class="block xl:inline">Where your child grows,</span>
+                                    <span class="block text-sky-800 xl:inline">learns, and shines!</span>
+                                </h1>
+                                <p class="mt-3 text-base text-slate-500 sm:mt-5 sm:text-lg sm:max-w-xl sm:mx-auto md:mt-5 md:text-xl lg:mx-0">
+                                    Welcome to Trinity Christian Daycare. We provide a safe, faith-based environment where caring, experienced staff nurture your child's heart and mind.
+                                </p>
+                                <div class="mt-5 sm:mt-8 sm:flex sm:justify-center lg:justify-start">
+                                    <div class="rounded-md shadow">
+                                        <button onclick="showPage('contact')" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-rose-400 hover:bg-rose-500 md:py-4 md:text-lg transition-colors">
+                                            Schedule a Tour
+                                        </button>
+                                    </div>
+                                    <div class="mt-3 sm:mt-0 sm:ml-3">
+                                        <button onclick="showPage('programs')" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-sky-700 bg-sky-100 hover:bg-sky-200 md:py-4 md:text-lg transition-colors">
+                                            View Programs
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </main>
+                    </div>
+                </div>
+                <div class="lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2 bg-sky-50">
+                    <img class="h-56 w-full object-cover sm:h-72 md:h-96 lg:w-full lg:h-full opacity-90" src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Happy children playing">
+                </div>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="py-12 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center">
+                        <h2 class="text-base font-bold tracking-wide text-rose-500 uppercase">What We Offer</h2>
+                        <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+                            A Place to Feel Safe & Loved
+                        </p>
+                    </div>
+                    <div class="mt-10">
+                        <dl class="space-y-10 md:space-y-0 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-10">
+                            <!-- Feature 1 -->
+                            <div class="relative">
+                                <dt>
+                                    <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-green-100 text-green-600">
+                                        <i data-lucide="utensils" class="h-6 w-6"></i>
+                                    </div>
+                                    <p class="ml-16 text-lg leading-6 font-medium text-slate-900">Nutritious Meals Included</p>
+                                </dt>
+                                <dd class="mt-2 ml-16 text-base text-slate-500">We provide hot, healthy meals and snacks. Infant foods are included!</dd>
+                            </div>
+                            <!-- Feature 2 -->
+                            <div class="relative">
+                                <dt>
+                                    <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-blue-100 text-blue-600">
+                                        <i data-lucide="baby" class="h-6 w-6"></i>
+                                    </div>
+                                    <p class="ml-16 text-lg leading-6 font-medium text-slate-900">Essentials Provided</p>
+                                </dt>
+                                <dd class="mt-2 ml-16 text-base text-slate-500">We take care of the details. Wipes are provided for all infants and toddlers.</dd>
+                            </div>
+                            <!-- Feature 3 -->
+                            <div class="relative">
+                                <dt>
+                                    <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-rose-100 text-rose-600">
+                                        <i data-lucide="heart" class="h-6 w-6"></i>
+                                    </div>
+                                    <p class="ml-16 text-lg leading-6 font-medium text-slate-900">Faith-Based Environment</p>
+                                </dt>
+                                <dd class="mt-2 ml-16 text-base text-slate-500">A nurturing Christian atmosphere where children learn values and love.</dd>
+                            </div>
+                            <!-- Feature 4 -->
+                            <div class="relative">
+                                <dt>
+                                    <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-yellow-100 text-yellow-600">
+                                        <i data-lucide="sun" class="h-6 w-6"></i>
+                                    </div>
+                                    <p class="ml-16 text-lg leading-6 font-medium text-slate-900">Creative Play & Learning</p>
+                                </dt>
+                                <dd class="mt-2 ml-16 text-base text-slate-500">Age-appropriate curriculum that prepares your child for school while having fun.</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="bg-sky-50 py-16 lg:py-24">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <h2 class="text-3xl font-extrabold text-center text-slate-900 mb-12">What Parents Are Saying</h2>
+                    <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+                        <div class="bg-white rounded-xl shadow-md p-8 relative">
+                            <div class="absolute top-0 left-0 transform -translate-y-1/2 translate-x-4">
+                                <div class="bg-yellow-300 rounded-full p-2 shadow-sm">
+                                    <i data-lucide="star" class="h-6 w-6 text-yellow-700 fill-current"></i>
+                                </div>
+                            </div>
+                            <p class="text-slate-600 italic mb-4">"I go to work with total peace of mind knowing my son is safe and loved. The staff is truly amazing."</p>
+                            <p class="text-sm font-bold text-slate-900">Sarah J. <span class="font-normal text-slate-500">- Toddler Mom</span></p>
+                        </div>
+                        <div class="bg-white rounded-xl shadow-md p-8 relative">
+                            <div class="absolute top-0 left-0 transform -translate-y-1/2 translate-x-4">
+                                <div class="bg-yellow-300 rounded-full p-2 shadow-sm">
+                                    <i data-lucide="star" class="h-6 w-6 text-yellow-700 fill-current"></i>
+                                </div>
+                            </div>
+                            <p class="text-slate-600 italic mb-4">"My daughter loves the hot meals! It's such a relief not to pack lunch every day. Highly recommend."</p>
+                            <p class="text-sm font-bold text-slate-900">Michael T. <span class="font-normal text-slate-500">- Preschool Dad</span></p>
+                        </div>
+                        <div class="bg-white rounded-xl shadow-md p-8 relative">
+                            <div class="absolute top-0 left-0 transform -translate-y-1/2 translate-x-4">
+                                <div class="bg-yellow-300 rounded-full p-2 shadow-sm">
+                                    <i data-lucide="star" class="h-6 w-6 text-yellow-700 fill-current"></i>
+                                </div>
+                            </div>
+                            <p class="text-slate-600 italic mb-4">"The Christian environment helps reinforce the values we teach at home. We love Trinity!"</p>
+                            <p class="text-sm font-bold text-slate-900">Rachel L. <span class="font-normal text-slate-500">- Infant Mom</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE: ABOUT -->
+        <div id="about" class="page-section">
+            <div class="max-w-4xl mx-auto px-4 py-12">
+                <h2 class="text-3xl font-bold text-slate-800 mb-6 text-center">About Our Daycare</h2>
+                <div class="bg-white shadow-lg rounded-2xl overflow-hidden mb-8">
+                    <img src="https://images.unsplash.com/photo-1587654780291-39c940483731?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Teacher and students" class="w-full h-64 object-cover">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold text-rose-500 mb-4">Our Mission</h3>
+                        <p class="text-slate-600 mb-6 leading-relaxed">
+                            At Trinity Christian Daycare, we believe every child is a gift from God. Located at 5655 N 89th Street, our mission is to provide a Christian-based environment where caring, experienced staff nurture your child's heart and mind through age-appropriate learning and creative play. We strive to be a place where families feel safe, supported, and loved.
+                        </p>
+                        
+                        <h3 class="text-2xl font-semibold text-sky-600 mb-4">Safety & Staff</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-center text-slate-700"><i data-lucide="shield-check" class="h-5 w-5 text-green-500 mr-3"></i>Licensed and certified staff dedicated to child development.</li>
+                            <li class="flex items-center text-slate-700"><i data-lucide="shield-check" class="h-5 w-5 text-green-500 mr-3"></i>Strict safety and cleanliness policies.</li>
+                            <li class="flex items-center text-slate-700"><i data-lucide="shield-check" class="h-5 w-5 text-green-500 mr-3"></i>CPR and First Aid trained caregivers.</li>
+                            <li class="flex items-center text-slate-700"><i data-lucide="shield-check" class="h-5 w-5 text-green-500 mr-3"></i>Secure environment for your peace of mind.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE: PROGRAMS -->
+        <div id="programs" class="page-section">
+            <div class="max-w-7xl mx-auto px-4 py-12">
+                <h2 class="text-3xl font-bold text-slate-800 mb-2 text-center">Our Programs</h2>
+                <p class="text-center text-slate-500 mb-12 max-w-2xl mx-auto">Tailored care and learning for every stage of your child's early years.</p>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="p-6 rounded-r-xl shadow-sm hover:shadow-md transition-shadow border-l-4 border-pink-400 bg-pink-50">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-slate-800">Infant Care</h3>
+                            <span class="bg-white px-2 py-1 rounded text-xs font-semibold text-slate-500 shadow-sm">4 Weeks - 12 Months</span>
+                        </div>
+                        <p class="text-slate-600">A warm, nurturing environment where your baby is held, loved, and engaged. We include infant foods and wipes to make your life easier.</p>
+                    </div>
+                    <div class="p-6 rounded-r-xl shadow-sm hover:shadow-md transition-shadow border-l-4 border-yellow-400 bg-yellow-50">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-slate-800">Toddlers</h3>
+                            <span class="bg-white px-2 py-1 rounded text-xs font-semibold text-slate-500 shadow-sm">1 - 2 Years</span>
+                        </div>
+                        <p class="text-slate-600">Active play and social interaction! We focus on language development, motor skills, and creative exploration in a safe space.</p>
+                    </div>
+                    <div class="p-6 rounded-r-xl shadow-sm hover:shadow-md transition-shadow border-l-4 border-green-400 bg-green-50">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-slate-800">Preschool</h3>
+                            <span class="bg-white px-2 py-1 rounded text-xs font-semibold text-slate-500 shadow-sm">3 - 4 Years</span>
+                        </div>
+                        <p class="text-slate-600">Getting ready for big school! Our curriculum introduces letters, numbers, and structured activities while maintaining a fun, play-based approach.</p>
+                    </div>
+                    <div class="p-6 rounded-r-xl shadow-sm hover:shadow-md transition-shadow border-l-4 border-sky-400 bg-sky-50">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-slate-800">School Age</h3>
+                            <span class="bg-white px-2 py-1 rounded text-xs font-semibold text-slate-500 shadow-sm">5 - 12 Years</span>
+                        </div>
+                        <p class="text-slate-600">A relaxing environment for after-school hours. We offer homework help, snacks, and supervised activities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE: SCHEDULE -->
+        <div id="schedule" class="page-section">
+            <div class="max-w-4xl mx-auto px-4 py-12">
+                <h2 class="text-3xl font-bold text-slate-800 mb-8 text-center">Sample Daily Schedule</h2>
+                <div class="bg-white rounded-2xl shadow-lg p-6 md:p-10 border border-slate-100">
+                    <p class="text-center text-slate-500 mb-8 italic">* Schedules vary by age group to meet specific developmental needs.</p>
+                    <div class="space-y-6" id="schedule-container">
+                        <!-- Items populated by JS or static -->
+                        <div class="flex items-center group"><div class="flex-shrink-0 w-24 text-right pr-4 text-sky-600 font-bold text-sm">06:30 AM</div><div class="relative flex items-center justify-center w-8 h-8 rounded-full bg-sky-100"><i data-lucide="sun" class="w-4 h-4 text-sky-600"></i></div><div class="flex-1 ml-4 border-l-2 border-slate-100 pl-4 py-2 -ml-4"><p class="text-slate-700 font-medium">Arrival / Free Play</p></div></div>
+                        <div class="flex items-center group"><div class="flex-shrink-0 w-24 text-right pr-4 text-sky-600 font-bold text-sm">08:30 AM</div><div class="relative flex items-center justify-center w-8 h-8 rounded-full bg-sky-100"><i data-lucide="utensils" class="w-4 h-4 text-sky-600"></i></div><div class="flex-1 ml-4 border-l-2 border-slate-100 pl-4 py-2 -ml-4"><p class="text-slate-700 font-medium">Breakfast</p></div></div>
+                        <div class="flex items-center group"><div class="flex-shrink-0 w-24 text-right pr-4 text-sky-600 font-bold text-sm">09:00 AM</div><div class="relative flex items-center justify-center w-8 h-8 rounded-full bg-sky-100"><i data-lucide="book-open" class="w-4 h-4 text-sky-600"></i></div><div class="flex-1 ml-4 border-l-2 border-slate-100 pl-4 py-2 -ml-4"><p class="text-slate-700 font-medium">Morning Circle (Bible Story)</p></div></div>
+                        <div class="flex items-center group"><div class="flex-shrink-0 w-24 text-right pr-4 text-sky-600 font-bold text-sm">09:30 AM</div><div class="relative flex items-center justify-center w-8 h-8 rounded-full bg-sky-100"><i data-lucide="smile" class="w-4 h-4 text-sky-600"></i></div><div class="flex-1 ml-4 border-l-2 border-slate-100 pl-4 py-2 -ml-4"><p class="text-slate-700 font-medium">Age-Appropriate Learning</p></div></div>
+                        <div class="flex items-center group"><div class="flex-shrink-0 w-24 text-right pr-4 text-sky-600 font-bold text-sm">12:00 PM</div><div class="relative flex items-center justify-center w-8 h-8 rounded-full bg-sky-100"><i data-lucide="utensils" class="w-4 h-4 text-sky-600"></i></div><div class="flex-1 ml-4 border-l-2 border-slate-100 pl-4 py-2 -ml-4"><p class="text-slate-700 font-medium">Hot Nutritious Lunch</p></div></div>
+                        <div class="flex items-center group"><div class="flex-shrink-0 w-24 text-right pr-4 text-sky-600 font-bold text-sm">12:45 PM</div><div class="relative flex items-center justify-center w-8 h-8 rounded-full bg-sky-100"><i data-lucide="clock" class="w-4 h-4 text-sky-600"></i></div><div class="flex-1 ml-4 border-l-2 border-slate-100 pl-4 py-2 -ml-4"><p class="text-slate-700 font-medium">Story Time & Nap Time</p></div></div>
+                        <div class="flex items-center group"><div class="flex-shrink-0 w-24 text-right pr-4 text-sky-600 font-bold text-sm">03:30 PM</div><div class="relative flex items-center justify-center w-8 h-8 rounded-full bg-sky-100"><i data-lucide="star" class="w-4 h-4 text-sky-600"></i></div><div class="flex-1 ml-4 border-l-2 border-slate-100 pl-4 py-2 -ml-4"><p class="text-slate-700 font-medium">Creative Arts / Free Play</p></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE: ENROLLMENT -->
+        <div id="enrollment" class="page-section">
+            <div class="max-w-4xl mx-auto px-4 py-12">
+                <div class="bg-sky-50 rounded-2xl p-8 mb-10 text-center">
+                    <h2 class="text-3xl font-bold text-slate-900 mb-4">Join Our Family</h2>
+                    <p class="text-lg text-slate-600 mb-6">We are currently enrolling children ages 4 Weeks – 12 Years!</p>
+                    <button onclick="showPage('contact')" class="bg-rose-500 text-white px-8 py-3 rounded-full font-bold hover:bg-rose-600 transition-colors shadow-lg">Schedule a Tour Today</button>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8 mb-12">
+                    <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-yellow-400">
+                        <h3 class="text-xl font-bold text-slate-800 mb-4 flex items-center"><i data-lucide="check-circle" class="w-5 h-5 text-yellow-500 mr-2"></i> Accepted Payments</h3>
+                        <p class="text-slate-600 mb-4">We believe quality care should be accessible. We accept:</p>
+                        <ul class="space-y-2 text-slate-700">
+                            <li>• State Assistance (Wisconsin Shares)</li>
+                            <li>• Private Pay</li>
+                            <li>• Co-Pays</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-green-400">
+                        <h3 class="text-xl font-bold text-slate-800 mb-4 flex items-center"><i data-lucide="book-open" class="w-5 h-5 text-green-500 mr-2"></i> Registration Steps</h3>
+                        <ol class="list-decimal list-inside space-y-3 text-slate-700">
+                            <li>Call <strong>414-369-1641</strong> to schedule a visit.</li>
+                            <li>Tour the facility and meet our director.</li>
+                            <li>Complete the registration packet.</li>
+                            <li>Submit immunization records.</li>
+                            <li>Welcome to Trinity!</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE: CONTACT -->
+        <div id="contact" class="page-section">
+            <div class="max-w-7xl mx-auto px-4 py-12">
+                <h2 class="text-3xl font-bold text-slate-800 mb-8 text-center">Contact Us</h2>
+                <div class="grid lg:grid-cols-2 gap-12">
+                    <div class="bg-white rounded-2xl shadow-lg p-8">
+                        <h3 class="text-2xl font-semibold text-sky-700 mb-6">Get in Touch</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <i data-lucide="phone" class="w-6 h-6 text-rose-500 mt-1 mr-4"></i>
+                                <div>
+                                    <p class="text-sm font-bold text-slate-400 uppercase tracking-wider">Phone</p>
+                                    <p class="text-xl font-bold text-slate-800">414-369-1641</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-lucide="map-pin" class="w-6 h-6 text-rose-500 mt-1 mr-4"></i>
+                                <div>
+                                    <p class="text-sm font-bold text-slate-400 uppercase tracking-wider">Address</p>
+                                    <p class="text-xl font-bold text-slate-800">5655 N 89th Street</p>
+                                    <p class="text-slate-600">Milwaukee, WI</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-lucide="shield-check" class="w-6 h-6 text-rose-500 mt-1 mr-4"></i>
+                                <div>
+                                    <p class="text-sm font-bold text-slate-400 uppercase tracking-wider">Provider Number</p>
+                                    <p class="text-lg text-slate-800">#7000589097 / 002</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-2xl shadow-lg p-8">
+                        <h3 class="text-2xl font-semibold text-sky-700 mb-6">Send a Message</h3>
+                        <form class="space-y-4" onsubmit="event.preventDefault(); alert('Message sent! We will contact you soon.');">
+                            <input type="text" class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-sky-500 outline-none" placeholder="Parent Name">
+                            <div class="grid grid-cols-2 gap-4">
+                                <input type="tel" class="w-full px-4 py-2 border border-slate-300 rounded-lg outline-none" placeholder="Phone">
+                                <input type="text" class="w-full px-4 py-2 border border-slate-300 rounded-lg outline-none" placeholder="Child's Age">
+                            </div>
+                            <textarea rows="4" class="w-full px-4 py-2 border border-slate-300 rounded-lg outline-none" placeholder="Message..."></textarea>
+                            <button type="submit" class="w-full bg-sky-500 text-white font-bold py-3 rounded-lg hover:bg-sky-600 transition-colors">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold text-sky-400 mb-4 font-heading">Trinity Christian Daycare</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Where your child grows, learns, and shines.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><a href="#" onclick="showPage('about')" class="hover:text-white">About Us</a></li>
+                        <li><a href="#" onclick="showPage('programs')" class="hover:text-white">Programs</a></li>
+                        <li><a href="#" onclick="showPage('enrollment')" class="hover:text-white">Enrollment</a></li>
+                        <li><a href="#" onclick="showPage('contact')" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Visit Us</h4>
+                    <p class="text-slate-400 text-sm mb-2">5655 N 89th Street<br>Milwaukee, WI</p>
+                    <p class="text-sky-400 font-bold mb-2">414-369-1641</p>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 text-center text-sm text-slate-600">
+                &copy; <span id="year"></span> Trinity Christian Daycare. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // 1. Navigation Logic
+        const pages = [
+            { id: 'home', label: 'Home' },
+            { id: 'about', label: 'About Us' },
+            { id: 'programs', label: 'Programs' },
+            { id: 'schedule', label: 'Daily Schedule' },
+            { id: 'enrollment', label: 'Enrollment' },
+            { id: 'contact', label: 'Contact Us' }
+        ];
+
+        function renderNavigation() {
+            const desktopMenu = document.getElementById('desktop-menu');
+            const mobileMenu = document.getElementById('mobile-menu-items');
+            
+            pages.forEach(page => {
+                // Desktop
+                const dBtn = document.createElement('button');
+                dBtn.innerText = page.label;
+                dBtn.className = `px-3 py-2 rounded-md text-sm font-medium transition-colors text-slate-600 hover:text-sky-600 hover:bg-slate-50 nav-link-${page.id}`;
+                dBtn.onclick = () => showPage(page.id);
+                desktopMenu.appendChild(dBtn);
+
+                // Mobile
+                const mBtn = document.createElement('button');
+                mBtn.innerText = page.label;
+                mBtn.className = `block w-full text-left px-3 py-4 rounded-md text-base font-medium text-slate-600 hover:text-sky-600 hover:bg-slate-50 nav-link-${page.id}`;
+                mBtn.onclick = () => { showPage(page.id); toggleMobileMenu(); };
+                mobileMenu.appendChild(mBtn);
+            });
+
+            // Add Call to Action Button to Desktop
+            const ctaBtn = document.createElement('button');
+            ctaBtn.innerText = "Schedule Tour";
+            ctaBtn.className = "ml-4 px-4 py-2 border border-transparent rounded-full shadow-sm text-sm font-medium text-white bg-rose-500 hover:bg-rose-600 transition-colors";
+            ctaBtn.onclick = () => showPage('contact');
+            desktopMenu.appendChild(ctaBtn);
+        }
+
+        function showPage(pageId) {
+            window.scrollTo(0, 0);
+            
+            // Hide all pages
+            document.querySelectorAll('.page-section').forEach(el => {
+                el.classList.remove('active');
+            });
+            
+            // Show selected page
+            document.getElementById(pageId).classList.add('active');
+
+            // Update nav styling (optional, basic implementation)
+            document.querySelectorAll(`[class*="nav-link-"]`).forEach(el => {
+                el.classList.remove('text-sky-600', 'bg-sky-50');
+                el.classList.add('text-slate-600');
+            });
+            document.querySelectorAll(`.nav-link-${pageId}`).forEach(el => {
+                el.classList.add('text-sky-600', 'bg-sky-50');
+                el.classList.remove('text-slate-600');
+            });
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // 2. Initialization
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('year').innerText = new Date().getFullYear();
+            renderNavigation();
+            showPage('home'); // Default page
+            lucide.createIcons();
+        });
+
+    </script>
+</body>
+</html>
